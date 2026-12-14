@@ -1,6 +1,7 @@
 # Seminar in Electrical and Computer Engineering (ECE)
 * [Seminar](https://en.wikipedia.org/wiki/Seminar)
 * [Seedbed](https://en.wikipedia.org/wiki/Seedbed)
+* [National Engineering Institute](https://www.projectnei.org/) (NEI)
 * [Capability Maturity Model Integration](https://en.wikipedia.org/wiki/Capability_Maturity_Model_Integration) (CMMI)
 * [Technology readiness level](https://en.wikipedia.org/wiki/Technology_readiness_level) (TRL)
 ## Seminar 1: Electrical Engineering (EE)
